@@ -12,4 +12,5 @@ Avaiable wallets in manifest:
 - nightly-wallet
 - unity-wallet
 - ethereum-wallets
+- near-auth
 - near-cli
